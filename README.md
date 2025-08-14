@@ -1,78 +1,49 @@
-# 🌍 Day 3 – CO₂ Emissions EDA & Visualization
+# 🎬 Day 4 - Movie Recommendation System (Content-Based Filtering)
 
-## 📌 Project Overview
-This project explores **global CO₂ emissions trends** from historical data across different countries and years.  
-We analyze **global growth**, **top emitters**, **country comparisons**, and even **interactive maps** to better understand emission patterns.
-
-**Dataset Example:**
-- Country
-- ISO Code
-- Year
-- Annual CO₂ emissions (in tonnes)
+This project is a **Content-Based Movie Recommendation System** built using **Python**, **Pandas**, **scikit-learn**, and **WordCloud**.  
+It suggests similar movies based on **genres, keywords, cast, and director information** using **Count Vectorization** and **Cosine Similarity**.
 
 ---
 
-## 📊 Key Insights
-- **Global emissions** have generally risen over the decades, with some dips during global crises.
-- **Top emitters** are dominated by China, USA, and India in recent years.
-- Growth patterns differ significantly between developed and developing nations.
+## 📌 Features
+- Recommends top 5 similar movies based on a given movie title
+- Uses **Natural Language Processing (NLP)** to process movie descriptions & metadata
+- Generates a **WordCloud** of popular tags
+- Shows **Top 10 most frequent words** in movie tags
+- Saves all generated plots in the `images/` folder
 
 ---
 
-## 📂 Folder Structure
-Day3_EDA_Visualization/
+## 📂 Project Structure
+Day4_movie_recommendation/
 │
-├── Data/
-│ └── co2_emissions.csv
-│
-├── Images/
-│ ├── global_trend.png
-│ ├── top_emitters.png
-│ ├── usa_china_india_trend.png
-│ ├── pakistan_growth_rate.png
-│
-├── co2_emissions_analysis.py
+├── data/
+│   └── tmdb_movies.csv
+├── notebooks/
+│   └── movie_recommendation.ipynb       
+    images/
+│   ├── wordcloud_genres.png
+│   ├── wordcloud_keywords.png
+│   ├── recommendations_example.png
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 
 
----
+## 🛠️ Installation
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Akhtar-Abas/Day4_movie_recommender.git
+   cd Day4_movie_recommender
+Install dependencies:
 
-## 🚀 How to Run the Project
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/YourUsername/Day3_EDA_Visualization.git
-cd Day3_EDA_Visualization
-pip install -r requirements.txt
-python co2_emissions_analysis.py
+pip install pandas numpy matplotlib scikit-learn wordcloud
 
-📦 Dependencies
-pandas → Data manipulation
 
-matplotlib & seaborn → Static visualizations
+Download dataset:
+TMDB 5000 Dataset on Kaggle
+Place both CSV files (tmdb_5000_movies.csv & tmdb_5000_credits.csv) in the project folder.
+▶️ Usage
 
-plotly → Interactive maps
+Run the notebook or Python file:
 
-numpy → Numerical operations
-
-📈 Visualizations Included
-Global CO₂ emissions trend over time
-
-Top 10 CO₂ emitters in the latest year
-
-Country-wise trends (USA, China, India)
-
-Interactive choropleth map for any year
-
-Yearly growth rate for a selected country
-
-💡 Next Steps / Future Improvements
-Add per capita emissions analysis
-
-Include renewable energy adoption trends
-
-Compare CO₂ emissions with GDP and population
-
-✍ Author: Akhtar Abas
-📅 Date: 2025-08-12
+recommend("Avatar")
